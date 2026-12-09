@@ -55,9 +55,18 @@ preferred-citation:
     - family-names: Mehra
       given-names: Anu
   year: 2026
-  collection-title: "2nd Workshop on Graph-enhanced LLMs for trustworthy Web data management (GLOW), co-located with ISWC"
+  collection-title: "CEUR Workshop Proceedings"
+  volume-title: "ISWC Workshop Joint Proceedings 2026"
+  volume: 4313
   conference:
     name: "GLOW @ ISWC 2026"
     city: Bari
     country: IT
-  url: https://joyjitchatterjee.github.io/assets/papers/glow-2026-power-line-om.pdf
+  url: https://ceur-ws.org/Vol-4313/glow-paper6.pdf
+  identifiers:
+    - type: url
+      value: https://arxiv.org/abs/2612.11766
+      description: "arXiv record of the same paper (2612.11766)"
+    - type: url
+      value: https://joyjitchatterjee.github.io/assets/papers/glow-2026-power-line-om.pdf
+      description: "Author-hosted PDF of the same paper"
