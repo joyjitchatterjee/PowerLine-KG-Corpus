@@ -6,11 +6,11 @@
 [![GLOW at ISWC](https://img.shields.io/badge/GLOW%20%40%20ISWC-2026-315c85)](https://glow-workshop.github.io/iswc2026/)
 [![Cite](https://img.shields.io/badge/cite-CITATION.cff-19786c)](CITATION.cff)
 
-Companion data for **[Graph-Grounded Multimodal Agent for Trustworthy Power-Line Operations and Maintenance](https://joyjitchatterjee.github.io/assets/papers/glow-2026-power-line-om.pdf)**, presented at GLOW @ ISWC 2026.
+Companion data for **[Graph-Grounded Multimodal Agent for Trustworthy Power-Line Operations and Maintenance](https://ceur-ws.org/Vol-4313/glow-paper6.pdf)**, presented at GLOW @ ISWC 2026 and published in [CEUR Workshop Proceedings, Vol. 4313](https://ceur-ws.org/Vol-4313/).
 
 Sania Verma, Joyjit Chatterjee, Jing Guo, Akash Marar, Rajendra Shankaran, Garima Sharma, Zekun Guo, and Anu Mehra.
 
-[Paper PDF](https://joyjitchatterjee.github.io/assets/papers/glow-2026-power-line-om.pdf) | [85 human annotations](data/annotations.csv) | [255-record companion](data/companion_descriptions.csv) | [Data cards](docs/DATA_CARD.md) | [Load the KG](docs/KNOWLEDGE_GRAPH.md) | [Citation](#citation)
+[Published paper (CEUR PDF)](https://ceur-ws.org/Vol-4313/glow-paper6.pdf) | [arXiv:2612.11766](https://arxiv.org/abs/2612.11766) | [Author-hosted PDF](https://joyjitchatterjee.github.io/assets/papers/glow-2026-power-line-om.pdf) | [85 human annotations](data/annotations.csv) | [255-record companion](data/companion_descriptions.csv) | [Data cards](docs/DATA_CARD.md) | [Load the KG](docs/KNOWLEDGE_GRAPH.md) | [Citation](#citation)
 
 ## Available resources
 
@@ -95,13 +95,17 @@ If you use the graph or annotations in research, please cite our paper and ident
   author = {Verma, Sania and Chatterjee, Joyjit and Guo, Jing and Marar, Akash and
             Shankaran, Rajendra and Sharma, Garima and Guo, Zekun and Mehra, Anu},
   booktitle = {2nd Workshop on Graph-enhanced LLMs for trustworthy Web data management (GLOW), co-located with ISWC},
+  series = {CEUR Workshop Proceedings},
+  volume = {4313},
   year = {2026},
   address = {Bari, Italy},
-  url = {https://joyjitchatterjee.github.io/assets/papers/glow-2026-power-line-om.pdf}
+  url = {https://ceur-ws.org/Vol-4313/glow-paper6.pdf},
+  eprint = {2612.11766},
+  archivePrefix = {arXiv}
 }
 ```
 
-Please also cite [InsPLAD](https://doi.org/10.1080/01431161.2023.2283900) when using its imagery or source labels. Both BibTeX entries are in [references.bib](references.bib). The workshop programme supports the paper citation; no unverified paper DOI or proceedings volume is supplied.
+Please also cite [InsPLAD](https://doi.org/10.1080/01431161.2023.2283900) when using its imagery or source labels. Both BibTeX entries are in [references.bib](references.bib). The preferred paper citation refers to the published CEUR version. The [arXiv record](https://arxiv.org/abs/2612.11766) and [author-hosted PDF](https://joyjitchatterjee.github.io/assets/papers/glow-2026-power-line-om.pdf) are alternative access links for the same paper, not separate publications.
 
 ## Licensing and contributions
 
